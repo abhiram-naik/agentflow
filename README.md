@@ -8,7 +8,7 @@ attempts are **retried with exponential backoff**, and every token streams to th
 
 ![CI](https://github.com/abhiram-naik/agentflow/actions/workflows/ci.yml/badge.svg)
 
-**Live demo:** _coming soon_
+**Live demo:** https://agentflow-xlww.onrender.com (free hosting: the first visit after a quiet period takes about a minute to wake up)
 
 ![Three analyst agents running in parallel](docs/hero.png)
 
