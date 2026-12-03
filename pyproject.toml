@@ -1,0 +1,21 @@
+[project]
+name = "agentflow"
+version = "1.0.0"
+description = "Multi-agent workflow builder: design agent pipelines as a DAG and watch them run live"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["frontend"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Scripted demo outputs are long Markdown prose; wrapping them would change the rendered text.
+"agentflow/providers/demo.py" = ["E501"]

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: agentflow
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      # Live mode only turns on if you add ANTHROPIC_API_KEY in the Render dashboard (Environment tab).
+      # Without it the site runs with demo agents, which need no key.
+      - key: LIVE_ACCESS_CODE
+        generateValue: true
+      - key: AGENTFLOW_MAX_CONCURRENT_RUNS
+        value: "4"
